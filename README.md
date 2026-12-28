@@ -10,7 +10,7 @@ Date: 2026-08-07
 
 Keep changes small and focused so they are easy to review.
 
-- Update the documentation when the interface changes.
-- Verify the change manually when tests cannot cover it.
-- Build the project from a clean checkout.
+- Describe the motivation and the behavior change in the pull request.
+- Format the code before committing.
+- Run the test suite locally.
 <!-- /docs:development:7543a667 -->
